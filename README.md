@@ -2,8 +2,6 @@
 
 A fork of [mit-pdos/xv6-riscv](https://github.com/mit-pdos/xv6-riscv) that adds a `pstree` command. It shows the parent-child relationships between xv6 processes, along with each process's state.
 
-Built for NUST SEECS, CS-333 Operating Systems (Module 4: pstree Command), by Muhammad Fasih Ul Islam and Abdullah Jawad.
-
 ## What it does
 
 `pstree` prints every live process as a tree. Each line shows the pid, the process name and its state, and each level of depth adds two spaces of indentation.
